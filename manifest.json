@@ -25,6 +25,7 @@
       "barWidth": 3,
       "barHeight": 0,
       "gap": 2,
+      "idleHeight": 2,
       "framerate": 30
     },
     "schema": [
@@ -67,6 +68,16 @@
         "step": 1,
         "defaultValue": 2,
         "description": "Space between bars in pixels."
+      },
+      {
+        "key": "idleHeight",
+        "type": "integer",
+        "label": "Idle baseline",
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "defaultValue": 2,
+        "description": "Bar height in pixels while nothing is playing. 0 hides the widget when idle."
       },
       {
         "key": "framerate",
